@@ -46,7 +46,7 @@ Contributors of these changes are:
 
 The list of authors can be obtained using
 ```
-git log --pretty=format:%an OLDTAG..NEWTAG
+git log --pretty=format:%an OLDTAG..NEWTAG | sort -u
 ```
 where ``OLDTAG`` is the previous version's tag and ``NEWTAG`` is the new version's tag. Both tags are in the format ``vX.Y.Z``.
 
