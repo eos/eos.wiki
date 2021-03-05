@@ -15,9 +15,10 @@ git commit -m "[eos] Version X.Y.Z"
 git tag vX.Y.Z HEAD
 ```
 
-4. Push the commit and tag directly to the ``master`` branch using this command:
+4. Push the commit and tag directly to the ``master`` branch using these commands:
 ```
 git push REMOTE vX.Y.Z
+git push REMOTE vX.Y.Z:master
 ```
 where ``REMOTE`` stands in for your name of the Github repository (typically ``origin``, ``eos`` or ``gh``).
 
