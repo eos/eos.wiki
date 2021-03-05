@@ -5,9 +5,15 @@
 2. Increment the EOS version in ``configure.ac``. The version reads ``X.Y.Z``.
 Minor releases should increment ``Z``. Releases that change the API should increment ``Y``.
 We stick to ``0.Y.Z`` for the time being.
-**Commit** your change, with the commit message ``[eos] Version X.Y.Z``.
+**Commit** your change, with the commit message ``[eos] Version X.Y.Z``, e.g. using
+```
+git commit -m "[eos] Version X.Y.Z"
+```
 
-3. Tag the commit as ``vX.Y.Z``; note the leading ``v``!
+3. Tag the commit as ``vX.Y.Z``; note the leading ``v``! You can use the command
+```
+git tag vX.Y.Z HEAD
+```
 
 4. Push the commit and tag directly to the ``master`` branch using this command:
 ```
