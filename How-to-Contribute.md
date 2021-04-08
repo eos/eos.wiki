@@ -42,7 +42,14 @@ make -j
 make check -j
 ```
 
- 6. Change EOS as you see fit, and commit your changes. Make sure that your commits are logically separated. For example, if you are adding several new constraints, please create one commit per constraint or logically connected group of constraints. Each commit must individually pass all checks. Use a expressive but concise commit message in the present tense imperative (```Add foo based on [ABC-2004]``` rather than ```Added foo based on [ABC-2004]```).
+ 6. Change EOS as you see fit, and commit your changes. Make sure that your commits are logically separated. For example, if you are adding several new constraints, please create one commit per constraint or logically connected group of constraints. Each commit must individually pass all checks. Prefix your commit message with ```[COMPONENT]```, where component identifies a component of the EOS software:
+ - for commits dominantly affecting the ```python/``` directory, use ```[python]```;
+ - for commits dominantly affecting one of the ```eos/XYZ``` directories, use ```[XYZ]```;
+ - for commits dominantly affecting the build scripts, ```.gitgnore```, ```.mailmap```, etc., use ```[infra]```;
+ - for commits dominantly affecting the Github Actions workflows, use ```[github]]```;
+ - for commits affecting more than one component, use ```[eos]```.
+
+Use an expressive but concise commit message in the present tense imperative (```[COMPONENT] Add foo based on [ABC-2004]``` rather than ```[COMPONENT] Added foo based on [ABC-2004]```).
 
  7. Push your changes from your local branch ```BRANCH``` to your Github (``gh``) remote's branch ```BRANCH```:
 
