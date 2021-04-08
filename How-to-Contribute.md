@@ -43,8 +43,10 @@ make check -j
 ```
 
  6. Change EOS as you see fit, and commit your changes. Make sure that your commits are logically separated. For example, if you are adding several new constraints, please create one commit per constraint or logically connected group of constraints. Each commit must individually pass all checks. Prefix your commit message with ```[COMPONENT]```, where component identifies a component of the EOS software:
- - for commits dominantly affecting the ```python/``` directory, use ```[python]```;
- - for commits dominantly affecting one of the ```eos/XYZ``` directories, use ```[XYZ]```;
+ - for commits dominantly affecting the documentation or the ```doc/``` directory, use ```[doc]```;
+ - for commits dominantly affecting the examples in the ```examples/``` directory, use ```[examples]```;
+ - for commits dominantly affecting the Pyton interface or the ```python/``` directory, use ```[python]```;
+ - for commits dominantly affecting one of the physics library in the ```eos/XYZ``` directory, use ```[XYZ]```;
  - for commits dominantly affecting the build scripts, ```.gitgnore```, ```.mailmap```, etc., use ```[infra]```;
  - for commits dominantly affecting the Github Actions workflows, use ```[github]]```;
  - for commits affecting more than one component, use ```[eos]```.
