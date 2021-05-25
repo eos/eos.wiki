@@ -5,10 +5,11 @@
 ***
 ### Upcoming Developer Meeting ###
 
- - [2021-05-25](Meeting-2021-05-25)
+ - [2021-06-08](Meeting-2021-06-08)
 
 ### Past Developer Meetings ###
 
+ - [2021-05-25](Meeting-2021-05-25)
  - [2021-04-27](Meeting-2021-04-27)
  - [2021-04-13](Meeting-2021-04-13)
  - [2021-03-30](Meeting-2021-03-30)
