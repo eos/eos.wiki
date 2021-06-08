@@ -1,6 +1,7 @@
 ### Developer Documentation ###
 
  - [How to prepare a new EOS release](How-to-prepare-a-new-release)
+ - [How to contribute a changeset](How-to-Contribute)
 
 ***
 ### Upcoming Developer Meeting ###
