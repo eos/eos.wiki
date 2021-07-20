@@ -37,4 +37,13 @@ class FooTest :
 };
 ```
 
+Tests must use the following C++ preprocessor macros to carry out the tests:
+ - to force a check failure with a message ``msg``, use ``TEST_CHECK_FAILED(msg);``
+ - to check if an expression ``a`` evaluates to true, use ``TEST_CHECK(a);``
+ - to check if two expressions ``a`` and ``b`` evaluate to the same result, use ``TEST_CHECK_EQUAL(a, b);``
+ - to check if two expressions ``a`` and ``b``, which yield a floating point number, are equal within
+   some tolerance ``eps``, use ``TEST_CHECK_NEARLY_EQUAL(a, b, eps);``
+ - to check if two expressions ``a`` and ``b``, which yield a floating point number, are equal within
+   a two-sided relative error ``eps``, use ``TEST_CHECK_RELATIVE_ERROR(a, b, eps);``
+
 ## Python test cases (``*_TEST.py``)
