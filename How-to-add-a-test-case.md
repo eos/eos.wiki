@@ -84,7 +84,7 @@ Refer to the [documentation](https://docs.python.org/3/library/unittest.html#uni
 
 Common use cases and tools used in a test function include
 
-- Validating a result: `self.assertEqual(input, expected_ouput)`
+- Validating a result: `self.assertEqual(actual_output, expected_output)`
 - Validating that a method raises an Exception, where the message can be checked against a regular expression:
 
 ```Python3
