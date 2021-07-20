@@ -47,3 +47,54 @@ Tests must use the following C++ preprocessor macros to carry out the tests:
    a two-sided relative error ``eps``, use ``TEST_CHECK_RELATIVE_ERROR(a, b, eps);``
 
 ## Python test cases (``*_TEST.py``)
+
+1. Each *test script* corresponds to a *module*.
+    - Assuming you want to test the functionality of the module `analysis.py`, you should name the test script `analysis_TEST.py`
+    - The script needs to be added to the EOS tests in the `Makefile.am` under `TESTS`.
+
+2. Each *test case* corresponds to a new class that inherits from `unittest.TestCase`.
+    - A test case is a series of similar tests that use the same *fixture* and *teardown*, code that is executed before and after every test is run.
+    - Assuming you want to validate the error handling of `eos.plot.Plotter.Observable`, you might add a class `plotterObservableExceptions(unittest.TestCase)`.
+    - Long, descriptive names are preferable for naming the tests (in contrast to human-used code).
+
+3. Each test of a test case must be defined as a member function of the class with the prefix `test_...(self)`.
+    - For a series of tests, it might be sensible to count the cases like `test_arg_kinematics_0(self)`, `test_arg_kinematics_1(self)`, and so on.
+    - A string following the function definition can briefly describe what is tested. The string is printed if the test fails. For example
+
+    ```
+    def test_arg_kinematics_0(self):
+        "Valid argument passed, should not fail"
+        
+        valid_kinematics = ...
+        myTestModule.function(kinematics=valid_kinematics)
+    ```
+
+4. Fixture code that should run before or after every test case can be defined in the member functions `setUp(self)` or `tearDown(self)`.
+
+5. To make the script function using a simple call `python3 module_TEST.py`, add the following snippet to the end of the file:
+
+```
+if __name__ == '__main__':
+    unittest.main(verbosity=5)
+```
+
+We use the [python unit test framework](https://docs.python.org/3/library/unittest.html). 
+The framework provides many useful methods as member functions of unittest.TestCase, which are inherited by the implemented test class.
+
+Common use cases and tools used in a test function include
+
+- Validating a result: `self.assertEqual(input, expected_ouput)`
+- Validating that a method raises an Exception, where the message can be checked against a regular expression:
+
+```
+with self.assertRaisesRegex(ValueError, regex_string):
+    myTestModule.function(invalidArgument)
+```
+
+To run a single python test script without installation, the environment variables can be made available temporarily.
+Assuming you are running the command from the top-level directory,
+
+```
+EOS_TESTS_CONSTRAINTS=$PWD/eos/constraints EOS_TESTS_PARAMETERS=$PWD/eos/parameters PYTHONPATH=$PWD/python/.libs/:$PWD/python \
+python3 python/eos/module_TEST.py
+```
