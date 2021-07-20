@@ -61,7 +61,7 @@ Tests must use the following C++ preprocessor macros to carry out the tests:
     - For a series of tests, it might be sensible to count the cases like `test_arg_kinematics_0(self)`, `test_arg_kinematics_1(self)`, and so on.
     - A string following the function definition can briefly describe what is tested. The string is printed if the test fails. For example
 
-    ```
+    ```Python3
     def test_arg_kinematics_0(self):
         "Valid argument passed, should not fail"
         
@@ -73,7 +73,7 @@ Tests must use the following C++ preprocessor macros to carry out the tests:
 
 5. To make the script function using a simple call `python3 module_TEST.py`, add the following snippet to the end of the file:
 
-```
+```Python3
 if __name__ == '__main__':
     unittest.main(verbosity=5)
 ```
@@ -87,7 +87,7 @@ Common use cases and tools used in a test function include
 - Validating a result: `self.assertEqual(input, expected_ouput)`
 - Validating that a method raises an Exception, where the message can be checked against a regular expression:
 
-```
+```Python3
 with self.assertRaisesRegex(ValueError, regex_string):
     myTestModule.function(invalidArgument)
 ```
@@ -95,7 +95,7 @@ with self.assertRaisesRegex(ValueError, regex_string):
 To run a single python test script without installation, the environment variables can be made available temporarily.
 Assuming you are running the command from the top-level directory,
 
-```
+```console
 EOS_TESTS_CONSTRAINTS=$PWD/eos/constraints EOS_TESTS_PARAMETERS=$PWD/eos/parameters PYTHONPATH=$PWD/python/.libs/:$PWD/python \
 python3 python/eos/module_TEST.py
 ```
