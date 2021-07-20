@@ -80,6 +80,7 @@ if __name__ == '__main__':
 
 We use the [python unit test framework](https://docs.python.org/3/library/unittest.html). 
 The framework provides many useful methods as member functions of unittest.TestCase, which are inherited by the implemented test class.
+Refer to the [documentation](https://docs.python.org/3/library/unittest.html#unittest.TestCase) for a complete list.
 
 Common use cases and tools used in a test function include
 
