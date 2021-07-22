@@ -10,6 +10,7 @@ When testing code contained in a file ``foo.cc`` or ``foo.py``, the correspondin
      2. The class ``TestCase`` is available through the ``<test/test.hh>`` header.
  3. Each test case must provide a unique identifier of type ``std::string`` to the ``TestCase`` constructor. This identified is shown when the test case is run, and helps to identify the offending test case when failing.
  4. Each test case must provide a virtual method ``void run() const``, which contains the test case logic.
+ 5. Each test case must be instantiated with a named object.
 
 So far, out test case looks as follows:
 ```C++
@@ -34,7 +35,7 @@ class FooTest :
         {
             // actual testing is done here.
         }
-};
+} foo_test; // see point 5
 ```
 
 Tests must use the following C++ preprocessor macros to carry out the tests:
