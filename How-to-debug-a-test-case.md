@@ -9,7 +9,7 @@ make -j -C *directory* check VERBOSE=1 TESTS=*name*_TEST
 where `*name*` and `*directory*` are the name and the directory of your failing test respectively.
 E.g.
 ```sh
-make -j -C eos/utils/ check-TESTS VERBOSE=1 TESTS=qualified-name_TEST
+make -j -C eos/utils/ check VERBOSE=1 TESTS=qualified-name_TEST
 ```
 For the tests in `eos/`, `check-TESTS` needs to be used:
 ```sh
