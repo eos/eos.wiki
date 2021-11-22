@@ -35,7 +35,7 @@ I have just released version X.Y.Z, which you can find [here](https://github.com
 Changes since version X'.Y'.Z' include:
 
  - changing SOMEFEATURE to do SOMETHING ELSE
- - adding NEWFEATURE to achieve SOMETHIN
+ - adding NEWFEATURE to achieve SOMETHING
  - fixing THINGS
 [all changes in the gerund]
 
@@ -55,4 +55,4 @@ where ``OLDTAG`` is the previous version's tag and ``NEWTAG`` is the new version
 
 7. Check that the source tarball and wheels have been uploaded to [PyPI](https://pypi.org/search/?q=eoshep)
 
-8. Check that the Debian packags have been uploaded to [packagecloud](https://packagecloud.io/eos/eos)
+8. Check that the Debian packages have been uploaded to [packagecloud](https://packagecloud.io/eos/eos)
