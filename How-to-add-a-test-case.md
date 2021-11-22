@@ -8,11 +8,11 @@ When testing code contained in a file ``foo.cc`` or ``foo.py``, the correspondin
  2. EOS provides a test case framework
      1. Each test case class must inherit from ``TestCase``.
      2. The class ``TestCase`` is available through the ``<test/test.hh>`` header.
- 3. Each test case must provide a unique identifier of type ``std::string`` to the ``TestCase`` constructor. This identified is shown when the test case is run, and helps to identify the offending test case when failing.
+ 3. Each test case must provide a unique identifier of type ``std::string`` to the ``TestCase`` constructor. This identifier is shown when the test case is run, and helps to identify the offending test case when failing.
  4. Each test case must provide a virtual method ``void run() const``, which contains the test case logic.
  5. Each test case must be instantiated with a named object.
 
-So far, out test case looks as follows:
+So far, our test case looks as follows:
 ```C++
 // in file eos/something/foo_TEST.cc:
 #include <test/test.hh> // see point 2.ii
