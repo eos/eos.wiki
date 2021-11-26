@@ -38,7 +38,7 @@ Contributors of these changes are:
 
 The list of authors can be obtained using
 ```
-git log --pretty=format:%an OLDTAG.. | sort -u
+git log --pretty=format:%aN OLDTAG.. | sort -u
 ```
 where ``OLDTAG`` is the previous version's tag in the format ``vX.Y.Z``.
 
