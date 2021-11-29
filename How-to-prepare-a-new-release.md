@@ -21,17 +21,17 @@ EOS Version X.Y.Z
 
 The description should read:
 ```
-I have just released version X.Y.Z, which you can find [here](https://github.com/eos/eos/releases/tag/vX.Y.Z).
+We have just released version X.Y.Z, which you can find [here](https://github.com/eos/eos/releases/tag/vX.Y.Z).
 
-Changes since version X'.Y'.Z' include:
+There have been XXX commits since version OLD, which can be inspected [here](https://github.com/eos/eos/compare/vOLD...vX.Y.Z).
+The changes include
 
- - changing SOMEFEATURE to do SOMETHING ELSE
- - adding NEWFEATURE to achieve SOMETHING
- - fixing THINGS
+ - changing SOMEFEATURE to do SOMETHING ELSE (A.N. Author)
+ - adding NEWFEATURE to achieve SOMETHING (N. Other-Author)
+ - fixing issue #123 (O. Ther-Author)
 [all changes in the gerund]
 
-Contributors of these changes are:
-
+Contributors of these commits are:
  - ...
 [list of authors, complete names, in alphabetical order of their last names]
 ```
