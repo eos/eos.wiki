@@ -1,6 +1,6 @@
 ### Upcoming Developer Meeting ###
 
- - [2021-08-17](Meeting-2021-08-17)
+ - [2021-12-07](Meeting-2021-12-07)
 
 ### Past Developer Meetings ###
 
