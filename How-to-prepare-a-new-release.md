@@ -4,7 +4,7 @@
 
 2. Increment the EOS version in ``configure.ac``. The version reads ``X.Y.Z``.
 Minor releases should increment ``Z``. Releases that change the API should increment ``Y``.
-We stick to ``0.Y.Z`` for the time being.
+We stick to ``1.Y.Z`` for the time being.
 **Commit** your change, with the commit message ``[eos] Version X.Y.Z``, e.g. using
 ```
 git commit -m "[eos] Version X.Y.Z"
