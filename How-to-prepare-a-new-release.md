@@ -42,7 +42,7 @@ git log --pretty=format:%aN OLDTAG.. | sort -u
 ```
 where ``OLDTAG`` is the previous version's tag in the format ``vX.Y.Z``.
 
-5. Check that a new release has been (automatically) submitted to [Zenodo](https://zenodo.org/)
+5. Check that a new release has been (automatically) submitted to [Zenodo](https://zenodo.org/search?page=1&size=20&q=eos)
 
 6. Check that the source tarball and wheels have been uploaded to [PyPI](https://pypi.org/search/?q=eoshep)
 
