@@ -9,12 +9,11 @@ We stick to ``1.Y.Z`` for the time being.
 ```
 git commit -m "[eos] Version X.Y.Z"
 ```
-Push it to the Github repository. You can use a PR if you prefer, but *do not tag* the commit yet.
+Push it to the Github repository. You can use a PR if you prefer, but **do not tag** the commit yet.
 
-3. On Github, tag the commit as ``vX.Y.Z``; note the leading ``v``!
-
-4. Create a release on Github via [Draft a new release](https://github.com/eos/eos/releases/new).
-The title should read:
+3. Create a release on Github via [Draft a new release](https://github.com/eos/eos/releases/new).
+Create a new tag for the current master branch and use ``vX.Y.Z`` for the tag; note the leading ``v``!
+The title of the new release should read:
 ```
 EOS Version X.Y.Z
 ```
@@ -42,8 +41,8 @@ git log --pretty=format:%aN OLDTAG.. | sort -u
 ```
 where ``OLDTAG`` is the previous version's tag in the format ``vX.Y.Z``.
 
-5. Check that a new release has been (automatically) submitted to [Zenodo](https://zenodo.org/search?page=1&size=20&q=eos)
+4. Check that a new release has been (automatically) submitted to [Zenodo](https://zenodo.org/search?page=1&size=20&q=eos)
 
-6. Check that the source tarball and wheels have been uploaded to [PyPI](https://pypi.org/search/?q=eoshep)
+5. Check that the source tarball and wheels have been uploaded to [PyPI](https://pypi.org/search/?q=eoshep)
 
-7. Check that the Debian packages have been uploaded to [packagecloud](https://packagecloud.io/eos/eos)
+6. Check that the Debian packages have been uploaded to [packagecloud](https://packagecloud.io/eos/eos)
