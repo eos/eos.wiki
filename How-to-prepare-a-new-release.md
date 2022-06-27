@@ -9,7 +9,7 @@ We stick to ``1.Y.Z`` for the time being.
 ```
 git commit -m "[eos] Version X.Y.Z"
 ```
-Push it to the Github repository.
+Push it to the Github repository. You can use a PR if you prefer, but *do not tag* the commit yet.
 
 3. On Github, tag the commit as ``vX.Y.Z``; note the leading ``v``!
 
