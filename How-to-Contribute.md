@@ -48,7 +48,7 @@ make check -j
  - for commits dominantly affecting the Pyton interface or the ```python/``` directory, use ```[python]```;
  - for commits dominantly affecting one of the physics library in the ```eos/XYZ``` directory, use ```[XYZ]```;
  - for commits dominantly affecting the build scripts, ```.gitgnore```, ```.mailmap```, etc., use ```[infra]```;
- - for commits dominantly affecting the Github Actions workflows, use ```[github]]```;
+ - for commits dominantly affecting the Github Actions workflows, use ```[github]```;
  - for commits affecting more than one component, use ```[eos]```.
 
 Use an expressive but concise commit message in the present tense imperative (```[COMPONENT] Add foo based on [ABC-2004]``` rather than ```[COMPONENT] Added foo based on [ABC-2004]```).
