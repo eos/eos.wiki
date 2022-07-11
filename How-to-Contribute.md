@@ -60,3 +60,9 @@ git push gh BRANCH
 ```
 
  8. Navigate to the [EOS pull requests](https://github.com/eos/eos/pulls) and create a new pull request. Select ```compare across forks``` and select your personal fork and your branch ```BRANCH```. Create the pull request.
+
+ 9. As part of the pull request process, the EOS developers will review your changes. Expect that we will request that you adjust your commits. To do that, ``git rebase -i`` or *interactive rebasing* is the tool of choice. Once you have adjusted the commits in your ```BRANCH```, you can force-push your updated branch to your Github remote repository:
+```
+git push --force gh BRANCH
+```
+The ongoing pull request will be updated. This process can now be iterated until everybody is happy with your commits and we merge the pull request into the ``master`` branch.
