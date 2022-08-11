@@ -46,3 +46,5 @@ where ``OLDTAG`` is the previous version's tag in the format ``vX.Y.Z``.
 5. Check that the source tarball and wheels have been uploaded to [PyPI](https://pypi.org/search/?q=eoshep)
 
 6. Check that the Debian packages have been uploaded to [packagecloud](https://packagecloud.io/eos/eos)
+
+**Important**: make sure that the test of the new release are finish before adding anything to the master branch! Otherwise you will cancel the tests and the new release will not be deployed...
