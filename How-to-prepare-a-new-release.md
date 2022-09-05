@@ -41,10 +41,12 @@ git log --pretty=format:%aN OLDTAG.. | sort -u
 ```
 where ``OLDTAG`` is the previous version's tag in the format ``vX.Y.Z``.
 
-4. Check that a new release has been (automatically) submitted to [Zenodo](https://zenodo.org/search?page=1&size=20&q=eos)
+4. Add the new version on [eos.github.io](https://github.com/eos/eos.github.io/tree/master/_posts) so that it appears on the website (could be automatized)
 
-5. Check that the source tarball and wheels have been uploaded to [PyPI](https://pypi.org/search/?q=eoshep)
+5. Check that a new release has been (automatically) submitted to [Zenodo](https://zenodo.org/search?page=1&size=20&q=eos)
 
-6. Check that the Debian packages have been uploaded to [packagecloud](https://packagecloud.io/eos/eos)
+6. Check that the source tarball and wheels have been uploaded to [PyPI](https://pypi.org/search/?q=eoshep)
+
+7. Check that the Debian packages have been uploaded to [packagecloud](https://packagecloud.io/eos/eos)
 
 **Important**: make sure that the tests of the new release are completed before adding anything to the master branch! Otherwise you will cancel the tests and the new release will not be deployed...
