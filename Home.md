@@ -9,3 +9,4 @@ Guidelines for contributors:
 
 Additional guidelines for EOS maintainers:
  - [How to prepare a new EOS release](How-to-prepare-a-new-release)
+ - [How to bump the docker images](How-to-bump-the-docker-images)
