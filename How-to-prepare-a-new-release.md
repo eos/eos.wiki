@@ -13,6 +13,7 @@ Push it to the Github repository. You can use a PR if you prefer, but **do not t
 
 3. Create a release on Github via [Draft a new release](https://github.com/eos/eos/releases/new).
 Create a new tag for the current master branch and use ``vX.Y.Z`` for the tag; note the leading ``v``!
+Make it the latest release by ticking the appropriate box.
 The title of the new release should read:
 ```
 EOS Version X.Y.Z
