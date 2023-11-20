@@ -30,14 +30,14 @@ cd ../BRANCH
 ```
 mkvirtualenv BRANCH
 workon BRANCH # if has not automatically been activated by the call to mkvirtualenv
-pip3 install 'matplotlib<3' h5py numpy scipy pyyaml
+pip3 install matplotlib numpy scipy pyyaml 'dynesty==2.0.3' networkx
 ```
 
  5. Setup, configure, build EOS, and make sure that it passes all checks:
 
 ```
 ./autogen.bash
-./configure --prefix=$WORKON_HOME/BRANCH --enable-python
+./configure --prefix=$WORKON_HOME/BRANCH
 make -j
 make check -j
 ```
