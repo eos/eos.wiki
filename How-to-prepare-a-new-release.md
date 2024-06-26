@@ -1,6 +1,6 @@
 # Step-by-step preparation
 
-1. Make sure that the master branch passes all CI/CD checks (mind that PR checks and master branch checks are not exactly the same).
+1. Make sure that the ``release`` branch passes all CI/CD checks (mind that PR checks and ``release`` branch checks are not exactly the same).
 
 2. Increment the EOS version in ``configure.ac``. The version reads ``X.Y.Z``.
 Minor releases should increment ``Z``. Releases that change the API should increment ``Y``.
