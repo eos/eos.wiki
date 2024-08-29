@@ -30,7 +30,7 @@ cd ../BRANCH
 ```
 mkvirtualenv BRANCH
 workon BRANCH # if has not automatically been activated by the call to mkvirtualenv
-pip3 install matplotlib numpy scipy pyyaml 'dynesty==2.0.3' networkx
+pip3 install matplotlib numpy scipy pyyaml 'dynesty==2.0.3' networkx argcomplete
 ```
 
  5. Setup, configure, build EOS, and make sure that it passes all checks:
