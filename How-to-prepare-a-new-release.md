@@ -46,7 +46,7 @@ where ``OLDTAG`` is the previous version's tag in the format ``vX.Y.Z``.
 
 5. Add the new version on [eos.github.io](https://github.com/eos/eos.github.io/tree/master/_posts) so that it appears on the website (could be automatized)
 
-6. Check that a new release has been (automatically) submitted to [Zenodo](https://zenodo.org/search?page=1&size=20&q=eos)
+6. Check that a new release has been (automatically) submitted to [Zenodo](https://zenodo.org/search?q=EOS%3A%20A%20Software%20for%20Flavor%20Physics%20Phenomenology&l=list&p=1&s=10&sort=bestmatch)
 
 7. Check that the source tarball and wheels have been uploaded to [PyPI](https://pypi.org/search/?q=eoshep)
 
