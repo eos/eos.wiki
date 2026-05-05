@@ -53,7 +53,9 @@ make check -j
 
 Use an expressive but concise commit message in the present tense imperative (```[COMPONENT] Add foo based on [ABC-2004]``` rather than ```[COMPONENT] Added foo based on [ABC-2004]```).
 
- 7. Push your changes from your local branch ```BRANCH``` to your Github (``gh``) remote's branch ```BRANCH```:
+ 7. If your changes are significant and/or user-facing, please add a summary to `Changelog.md`. (This might be easiest to do once the PR has been pushed and discussed.)
+
+ 8. Push your changes from your local branch ```BRANCH``` to your Github (``gh``) remote's branch ```BRANCH```:
 
 ```
 git push gh BRANCH
