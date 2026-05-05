@@ -4,7 +4,7 @@
 
 2. Check that all the figures are correctly rendered in the documentation, since we have no way of automating this test.
 
-3. Increment the EOS version in ``configure.ac``. The version reads ``X.Y.Z``.
+3. Increment the EOS version in ``configure.ac`` **and** in the Changelog.md. The version reads ``X.Y.Z``.
 Minor releases should increment ``Z``. Releases that change the API should increment ``Y``.
 We stick to ``1.Y.Z`` for the time being.
 **Commit** your change, with the commit message ``[eos] Version X.Y.Z``, e.g. using
