@@ -61,9 +61,9 @@ Use an expressive but concise commit message in the present tense imperative (``
 git push gh BRANCH
 ```
 
- 8. Navigate to the [EOS pull requests](https://github.com/eos/eos/pulls) and create a new pull request. Select ```compare across forks``` and select your personal fork and your branch ```BRANCH```. Create the pull request.
+ 9. Navigate to the [EOS pull requests](https://github.com/eos/eos/pulls) and create a new pull request. Select ```compare across forks``` and select your personal fork and your branch ```BRANCH```. Create the pull request.
 
- 9. As part of the pull request process, the EOS developers will review your changes. Expect that we will request that you adjust your commits. To do that, ``git rebase -i`` or *interactive rebasing* is the tool of choice. Once you have adjusted the commits in your ```BRANCH```, you can force-push your updated branch to your Github remote repository:
+ 10. As part of the pull request process, the EOS developers will review your changes. Expect that we will request that you adjust your commits. To do that, ``git rebase -i`` or *interactive rebasing* is the tool of choice. Once you have adjusted the commits in your ```BRANCH```, you can force-push your updated branch to your Github remote repository:
 ```
 git push --force gh BRANCH
 ```
