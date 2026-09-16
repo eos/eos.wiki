@@ -30,7 +30,7 @@ cd ../BRANCH
 ```
 mkvirtualenv BRANCH
 workon BRANCH # if has not automatically been activated by the call to mkvirtualenv
-pip3 install matplotlib numpy scipy pyyaml 'dynesty==2.0.3' networkx argcomplete
+pip3 install matplotlib numpy scipy pyyaml dynesty argcomplete pre-commit gitlint
 ```
 
  5. Setup, configure, build EOS, and make sure that it passes all checks:
@@ -42,7 +42,14 @@ make -j
 make check -j
 ```
 
- 6. Change EOS as you see fit, and commit your changes. Make sure that your commits are logically separated. For example, if you are adding several new constraints, please create one commit per constraint or logically connected group of constraints. Each commit must individually pass all checks. Prefix your commit message with ```[COMPONENT]```, where component identifies a component of the EOS software:
+6. Setup the pre-commit and gitlint hooks:
+
+```
+pre-commit install --install-hooks
+gitlink install-hook
+```
+
+ 7. Change EOS as you see fit, and commit your changes. Make sure that your commits are logically separated. For example, if you are adding several new constraints, please create one commit per constraint or logically connected group of constraints. Each commit must individually pass all checks. Prefix your commit message with ```[COMPONENT]```, where component identifies a component of the EOS software:
  - for commits dominantly affecting the documentation or the ```doc/``` directory, use ```[doc]```;
  - for commits dominantly affecting the examples in the ```examples/``` directory, use ```[examples]```;
  - for commits dominantly affecting the Pyton interface or the ```python/``` directory, use ```[python]```;
@@ -53,17 +60,17 @@ make check -j
 
 Use an expressive but concise commit message in the present tense imperative (```[COMPONENT] Add foo based on [ABC-2004]``` rather than ```[COMPONENT] Added foo based on [ABC-2004]```).
 
- 7. If your changes are significant and/or user-facing, please add a summary to `Changelog.md`. (This might be easiest to do once the PR has been pushed and discussed.)
+ 8. If your changes are significant and/or user-facing, please add a summary to `Changelog.md`. (This might be easiest to do once the PR has been pushed and discussed.)
 
- 8. Push your changes from your local branch ```BRANCH``` to your Github (``gh``) remote's branch ```BRANCH```:
+ 9. Push your changes from your local branch ```BRANCH``` to your Github (``gh``) remote's branch ```BRANCH```:
 
 ```
 git push gh BRANCH
 ```
 
- 9. Navigate to the [EOS pull requests](https://github.com/eos/eos/pulls) and create a new pull request. Select ```compare across forks``` and select your personal fork and your branch ```BRANCH```. Create the pull request.
+ 10. Navigate to the [EOS pull requests](https://github.com/eos/eos/pulls) and create a new pull request. Select ```compare across forks``` and select your personal fork and your branch ```BRANCH```. Create the pull request.
 
- 10. As part of the pull request process, the EOS developers will review your changes. Expect that we will request that you adjust your commits. To do that, ``git rebase -i`` or *interactive rebasing* is the tool of choice. Once you have adjusted the commits in your ```BRANCH```, you can force-push your updated branch to your Github remote repository:
+ 11. As part of the pull request process, the EOS developers will review your changes. Expect that we will request that you adjust your commits. To do that, ``git rebase -i`` or *interactive rebasing* is the tool of choice. Once you have adjusted the commits in your ```BRANCH```, you can force-push your updated branch to your Github remote repository:
 ```
 git push --force gh BRANCH
 ```
