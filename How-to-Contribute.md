@@ -46,7 +46,7 @@ make check -j
 
 ```
 pre-commit install --install-hooks
-gitlink install-hook
+gitlint install-hook
 ```
 
  7. Change EOS as you see fit, and commit your changes. Make sure that your commits are logically separated. For example, if you are adding several new constraints, please create one commit per constraint or logically connected group of constraints. Each commit must individually pass all checks. Prefix your commit message with ```[COMPONENT]```, where component identifies a component of the EOS software:
